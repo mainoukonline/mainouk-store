@@ -1,0 +1,58 @@
+{
+ "0": {
+  "name": "The Chairman Two-Piece",
+  "price": 2499
+ },
+ "1": {
+  "name": "Midnight Tuxedo",
+  "price": 3299
+ },
+ "2": {
+  "name": "Regent Three-Piece",
+  "price": 3499
+ },
+ "3": {
+  "name": "Savoy Double-Breasted",
+  "price": 2999
+ },
+ "4": {
+  "name": "Linen Ceremony Suit",
+  "price": 2199
+ },
+ "5": {
+  "name": "Power Blazer Suit",
+  "price": 2399
+ },
+ "6": {
+  "name": "Boss Pinstripe Suit",
+  "price": 2599
+ },
+ "7": {
+  "name": "Soirée Column Dress",
+  "price": 1499
+ },
+ "8": {
+  "name": "Sculpted Midi Dress",
+  "price": 1199
+ },
+ "9": {
+  "name": "Crisp Formal Shirt",
+  "price": 499
+ },
+ "10": {
+  "name": "Tailored Trousers",
+  "price": 799
+ },
+ "11": {
+  "name": "Silk Tie and Square",
+  "price": 349
+ },
+ "12": {
+  "name": "Oxford Leather Shoe",
+  "price": 1299
+ },
+ "13": {
+  "name": "Ivory Wedding Tuxedo",
+  "price": 3999
+ }
+}
