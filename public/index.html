@@ -263,7 +263,7 @@ function render(){
   <button class="heart" data-wish="${p.id}" aria-pressed="${wish.includes(p.id)}" aria-label="Save ${esc(p.name)}">${heart}</button>
   <h3>${esc(p.name)}</h3>${price(p)}<div class="sw">${p.colors.map(c=>`<i style="background:${C[c]}" title="${c}"></i>`).join("")}</div>
   <button class="btn o" data-open="${p.id}">Add to bag</button></article>`).join("")||`<p>${wishOnly?"Nothing saved yet. Tap a heart to keep a piece here.":"No pieces match. Try another search or occasion."}</p>`;
- $("#nav").innerHTML=["All","New in","Men","Women","Accessories","Sale"].map(d=>`<button data-go="${d}" aria-pressed="${!wishOnly&&d===dept}">${d==="All"?"Shop all":d}</button>`).join("");
+ $("#nav").innerHTML=["All","New in","Men","Women","Accessories","Sale"].map(d=>`<button data-go="${d}" aria-pressed="${!wishOnly&&d===dept}">${d==="All"?"Shop":d==="New in"?"New":d}</button>`).join("");
  $("#wn").textContent=wish.length;$("#wn").hidden=!wish.length;
 }
 const toShop=()=>$("#shop").scrollIntoView();
